@@ -1,0 +1,4 @@
+The disadvantage is that other classes cannot
+easily access or modify the instance variables of
+that class, especially when those variables are
+declared private.
