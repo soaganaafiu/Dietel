@@ -35,5 +35,37 @@ public class AccountTest {
 
         System.out.printf("%s balance: $%.2f%n", account1.getName(), account1.getBalance());
         System.out.printf("%s balance: $%.2f%n%n", account2.getName(), account2.getBalance());
+
+
+
+
+
+
+
+        System.out.print("Enter withdrawal amount for account1 %n: ");
+        double withdrawAmount = input.nextDouble();
+
+
+        System.out.printf("%nwithdrawing $%.2f from account1%n", withdrawAmount);
+        account1.withdraw(withdrawAmount);
+
+        System.out.printf("%s balance: $%.2f%n", account1.getName(), account1.getBalance());
+
+
+
+
+
+
+
+
+        System.out.print("Enter withdrawal amount for account2%n: ");
+        withdrawAmount = input.nextDouble();
+
+
+        System.out.printf("%nwithdrawing $%.2f from account2%n", withdrawAmount);
+        account2.withdraw(withdrawAmount);
+
+
+        System.out.printf("%s balance: $%.2f%n", account2.getName(), account2.getBalance());
     }
 }
