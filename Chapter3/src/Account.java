@@ -24,8 +24,7 @@ public class Account{
         this.name = name;
     }
 
-    public String getName(){
-        return name;
+    public String getName(){return name;
     }
 
     public double withdraw(double withrawalAmount){
