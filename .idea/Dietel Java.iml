@@ -11,6 +11,7 @@
       <sourceFolder url="file://$MODULE_DIR$/Chapter4/test" isTestSource="true" />
       <sourceFolder url="file://$MODULE_DIR$/Chapter1/src" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/Chapter2/src" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/Chapter8/src" isTestSource="false" />
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
