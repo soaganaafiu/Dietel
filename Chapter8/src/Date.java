@@ -25,13 +25,25 @@ public class Date {
         System.out.printf("Date object constructor for date %s%n", this);
     }
 
-    public void nextDay(){
+    public void nextDay() {
         day++;
-        if(day > daysPerMonth[month] && !(month == 2 && day == 29)){
+
+        if (day > getDaysInMonth()) {
             day = 1;
             nextMonth();
-
         }
+    }
+
+    private int getDaysInMonth() {
+        if (month == 2 && isLeapYear(year)) {
+            return 29;
+        }
+
+        return daysPerMonth[month];
+    }
+
+    private boolean isLeapYear(int year) {
+        return year % 400 == 0 || (year % 4 == 0 && year % 100 != 0);
     }
 
     private void nextMonth() {
