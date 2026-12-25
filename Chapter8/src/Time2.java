@@ -3,14 +3,17 @@ public class Time2 {
     private int totalSeconds;
 
     public Time2(){
+
         this(0, 0, 0);
     }
 
     public Time2(int hour){
+
         this(hour, 0, 0);
     }
 
     public Time2(int hour, int minute){
+
         this(hour, minute, 0);
     }
 
@@ -97,5 +100,7 @@ public class Time2 {
                 ((getHour() == 0 || getHour() == 12) ? 12 : getHour() % 12),
                 getMinute(), getSecond(), (getHour() < 12 ? "AM" : "PM"));
     }
+
+
 
 }
