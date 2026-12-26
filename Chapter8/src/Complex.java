@@ -26,6 +26,10 @@ public class Complex {
     }
 
     public String toString() {
+        if (imaginaryPart < 0) {
+            return String.format("%.1f - %.1fi", realPart, Math.abs(imaginaryPart));
+        }
+
         return String.format("%.1f + %.1fi", realPart, imaginaryPart);
     }
 }
